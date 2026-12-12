@@ -19,7 +19,7 @@ const valueAreas = [
   {
     num: '03',
     title: 'Your pricing',
-    body: 'Get clear on dollar pricing and receiving payments — so income isn’t stuck in “maybe later.”',
+    body: 'Get clear on dollar pricing and receiving payments so income isn’t stuck in “maybe later.”',
     accent: true,
   },
 ]
@@ -102,7 +102,7 @@ export default function App() {
                 The Teacher <span className="accent">Economy</span>
               </h1>
               <p className="hero-title">
-                Need a second stream of income — without quitting the job you{' '}
+                Need a second stream of income without quitting the job you{' '}
                 <em>love</em>?
               </p>
               <p className="hero-lede">
@@ -120,7 +120,7 @@ export default function App() {
                   <ArrowIcon />
                 </a>
                 <span className="price-note">
-                  Free to start · Under 2 minutes · Then $10/mo
+                  Free to start. Under 2 minutes. Then $10/mo
                 </span>
               </div>
             </div>
@@ -146,8 +146,8 @@ export default function App() {
                 Three areas that decide tutoring <em>income</em>
               </h2>
               <p className="section-lede">
-                Join so we can help you measure and improve exactly these three —
-                nothing fluff, nothing vague.
+                Join so we can help you measure and improve exactly these three.
+                Nothing fluff, nothing vague.
               </p>
             </div>
 
@@ -182,7 +182,7 @@ export default function App() {
                     <span className="mark-yes" aria-hidden="true">
                       ✓
                     </span>
-                    You teach — school, academy, or tutoring
+                    You teach: school, academy, or tutoring
                   </li>
                   <li>
                     <span className="mark-yes" aria-hidden="true">
@@ -206,7 +206,7 @@ export default function App() {
                     <span className="mark-no" aria-hidden="true">
                       ×
                     </span>
-                    Get-rich-quick schemes
+                    Get rich quick schemes
                   </li>
                   <li>
                     <span className="mark-no" aria-hidden="true">
@@ -218,7 +218,7 @@ export default function App() {
                     <span className="mark-no" aria-hidden="true">
                       ×
                     </span>
-                    Passive-income hype
+                    Passive income hype
                   </li>
                 </ul>
               </div>
@@ -234,7 +234,7 @@ export default function App() {
               </div>
               <p>
                 Built by <strong>Taimur Hassan</strong>, founder of Mehran
-                Education System — years hiring, training, and working alongside
+                Education System. Years hiring, training, and working alongside
                 teachers. Sharp goal inside:{' '}
                 <strong>your first paid online student in 30 days</strong>.
               </p>
@@ -268,7 +268,7 @@ export default function App() {
               <ArrowIcon />
             </a>
             <p className="join-note reveal reveal-delay-3">
-              Then $10/month · Cancel anytime
+              Then $10/month. Cancel anytime
             </p>
           </div>
         </section>
