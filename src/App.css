@@ -316,45 +316,6 @@
   background: var(--violet);
 }
 
-/* Learn */
-.learn-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.15rem 2.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.learn-list li {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.9rem;
-  align-items: start;
-  padding: 1.1rem 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 1.08rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.check {
-  width: 1.35rem;
-  height: 1.35rem;
-  margin-top: 0.15rem;
-  border-radius: 50%;
-  background: var(--lime);
-  color: var(--char);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.check svg {
-  width: 0.7rem;
-  height: 0.7rem;
-}
-
 /* Fit */
 .fit {
   display: grid;
@@ -602,13 +563,8 @@
     border-bottom: 1px solid var(--line);
   }
 
-  .learn-list,
   .fit {
     grid-template-columns: 1fr;
-    gap: 0.25rem;
-  }
-
-  .fit {
     gap: 2.5rem;
   }
 

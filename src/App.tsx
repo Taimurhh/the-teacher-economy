@@ -5,47 +5,24 @@ const SKOOL_URL = 'https://www.skool.com/the-teacher-economy-1351'
 const asset = (path: string) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 
-const steps = [
+const valueAreas = [
   {
     num: '01',
-    title: 'Package your subject',
-    body: 'Turn what you already teach into an online offer students will pay for.',
+    title: 'Your offer',
+    body: 'Measure whether your subject is packaged as an online tutoring offer students will actually pay for.',
   },
   {
     num: '02',
-    title: 'Find students',
-    body: 'Know where international students look — and how to pitch them with clarity.',
+    title: 'Your pipeline',
+    body: 'Improve where you find students, how you pitch them, and how you book the first paid trial.',
   },
   {
     num: '03',
-    title: 'Get paid in dollars',
-    body: 'Price in USD with confidence and receive payments the right way.',
+    title: 'Your pricing',
+    body: 'Get clear on dollar pricing and receiving payments — so income isn’t stuck in “maybe later.”',
     accent: true,
   },
 ]
-
-const learn = [
-  'Build an online tutoring offer',
-  'Price confidently in dollars',
-  'Teach online like a pro',
-  'Find students & clients worldwide',
-  'Get paid reliably across borders',
-  'Grow from 1 student to steady income',
-]
-
-function CheckIcon() {
-  return (
-    <svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
-      <path
-        d="M2.2 6.2L4.7 8.7L9.8 3.3"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  )
-}
 
 function ArrowIcon() {
   return (
@@ -71,7 +48,6 @@ function useReveal() {
     const nodes = Array.from(root.querySelectorAll('.reveal'))
     const show = (el: Element) => el.classList.add('is-in')
 
-    // Hero is already on screen — reveal immediately so the first paint isn't blank.
     nodes
       .filter((node) => node.closest('.hero'))
       .forEach(show)
@@ -113,7 +89,7 @@ export default function App() {
             </span>
           </a>
           <a className="nav-cta" href={SKOOL_URL} target="_blank" rel="noreferrer">
-            Join for $10/mo
+            Start free trial
           </a>
         </div>
       </header>
@@ -126,11 +102,13 @@ export default function App() {
                 The Teacher <span className="accent">Economy</span>
               </h1>
               <p className="hero-title">
-                Your teaching is <em>worth more</em> than your salary.
+                Still stuck on a school salary — even though you already know how
+                to <em>teach</em>?
               </p>
               <p className="hero-lede">
-                Learn to tutor online, land international students, and get paid
-                in dollars — without leaving the classroom.
+                Join the community and get a clear path to online tutoring income:
+                offer, pipeline, and pricing — starting with your first paid
+                student.
               </p>
               <div className="cta-row">
                 <a
@@ -139,10 +117,12 @@ export default function App() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Join The Teacher Economy
+                  Start free trial
                   <ArrowIcon />
                 </a>
-                <span className="price-note">$10/month · Cancel anytime</span>
+                <span className="price-note">
+                  Free to start · Under 2 minutes · Then $10/mo
+                </span>
               </div>
             </div>
 
@@ -159,53 +139,32 @@ export default function App() {
           <div className="hero-rail" aria-hidden="true" />
         </section>
 
-        <section className="section" id="how">
+        <section className="section" id="value">
           <div className="shell">
             <div className="section-head reveal">
-              <p className="section-kicker">How it works</p>
+              <p className="section-kicker">What we measure</p>
               <h2 className="section-title">
-                From classroom to <em>global income</em>
+                Three areas that decide tutoring <em>income</em>
               </h2>
-              <p className="section-lede">Three steps. Real skills. No shortcuts.</p>
-            </div>
-
-            <div className="steps">
-              {steps.map((step, i) => (
-                <article
-                  key={step.num}
-                  className={`step reveal reveal-delay-${i + 1}${step.accent ? ' is-accent' : ''}`}
-                >
-                  <span className="step-num">{step.num}</span>
-                  <h3>{step.title}</h3>
-                  <p>{step.body}</p>
-                  {step.accent ? <div className="step-bar" aria-hidden="true" /> : null}
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section" id="learn">
-          <div className="shell">
-            <div className="section-head reveal">
-              <p className="section-kicker">Inside the community</p>
-              <h2 className="section-title">What you’ll learn</h2>
               <p className="section-lede">
-                Everything you need to go from classroom teacher to paid online
-                tutor.
+                Join so we can help you measure and improve exactly these three —
+                nothing fluff, nothing vague.
               </p>
             </div>
 
-            <ul className="learn-list">
-              {learn.map((item, i) => (
-                <li key={item} className={`reveal reveal-delay-${(i % 3) + 1}`}>
-                  <span className="check">
-                    <CheckIcon />
-                  </span>
-                  <span>{item}</span>
-                </li>
+            <div className="steps">
+              {valueAreas.map((area, i) => (
+                <article
+                  key={area.num}
+                  className={`step reveal reveal-delay-${i + 1}${area.accent ? ' is-accent' : ''}`}
+                >
+                  <span className="step-num">{area.num}</span>
+                  <h3>{area.title}</h3>
+                  <p>{area.body}</p>
+                  {area.accent ? <div className="step-bar" aria-hidden="true" /> : null}
+                </article>
               ))}
-            </ul>
+            </div>
           </div>
         </section>
 
@@ -275,9 +234,10 @@ export default function App() {
                 <img src={asset('brand/te-mark-on-dark.svg')} alt="" width={48} height={48} />
               </div>
               <p>
-                Run by <strong>Taimur Hassan</strong>, founder of Mehran Education
-                System — years spent hiring, training, and working with teachers.
-                Goal: your first paid online student in 30 days.
+                Built by <strong>Taimur Hassan</strong>, founder of Mehran
+                Education System — years hiring, training, and working alongside
+                teachers. Sharp goal inside:{' '}
+                <strong>your first paid online student in 30 days</strong>.
               </p>
             </div>
           </div>
@@ -293,10 +253,11 @@ export default function App() {
               height={180}
             />
             <h2 className="reveal reveal-delay-1">
-              Join The Teacher <em>Economy</em>
+              Ready to start earning from what you <em>teach</em>?
             </h2>
             <p className="reveal reveal-delay-2">
-              Your teaching is <em>worth more</em> than your salary.
+              Free trial. Under 2 minutes. Immediate next steps inside the
+              community.
             </p>
             <a
               className="btn-primary reveal reveal-delay-3"
@@ -304,11 +265,11 @@ export default function App() {
               target="_blank"
               rel="noreferrer"
             >
-              Join for $10/month
+              Start free trial
               <ArrowIcon />
             </a>
             <p className="join-note reveal reveal-delay-3">
-              Private community · Cancel anytime
+              Then $10/month · Cancel anytime
             </p>
           </div>
         </section>
