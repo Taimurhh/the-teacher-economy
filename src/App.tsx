@@ -102,13 +102,12 @@ export default function App() {
                 The Teacher <span className="accent">Economy</span>
               </h1>
               <p className="hero-title">
-                Still stuck on a school salary — even though you already know how
-                to <em>teach</em>?
+                Need a second stream of income — without quitting the job you{' '}
+                <em>love</em>?
               </p>
               <p className="hero-lede">
-                Join the community and get a clear path to online tutoring income:
-                offer, pipeline, and pricing — starting with your first paid
-                student.
+                Join for a clear path to your first paid online students: package
+                your offer, build a pipeline, and price with confidence.
               </p>
               <div className="cta-row">
                 <a
