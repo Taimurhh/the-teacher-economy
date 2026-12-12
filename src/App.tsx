@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'react'
 import './App.css'
 
 const SKOOL_URL = 'https://www.skool.com/the-teacher-economy-1351'
+const asset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 
 const steps = [
   {
@@ -104,7 +106,7 @@ export default function App() {
       <header className="nav">
         <div className="shell nav-inner">
           <a className="brand-lockup" href="#top" aria-label="The Teacher Economy home">
-            <img src="/brand/te-mark-on-dark.svg" alt="" width={40} height={40} />
+            <img src={asset('brand/te-mark-on-dark.svg')} alt="" width={40} height={40} />
             <span className="brand-word">
               <span>The Teacher</span>
               <span>Economy</span>
@@ -147,7 +149,7 @@ export default function App() {
             <div className="hero-visual reveal reveal-delay-2" aria-hidden="true">
               <img
                 className="hero-mark"
-                src="/brand/te-mark-on-dark.svg"
+                src={asset('brand/te-mark-on-dark.svg')}
                 alt=""
                 width={420}
                 height={420}
@@ -270,7 +272,7 @@ export default function App() {
           <div className="shell">
             <div className="founder reveal">
               <div className="founder-mark">
-                <img src="/brand/te-mark-on-dark.svg" alt="" width={48} height={48} />
+                <img src={asset('brand/te-mark-on-dark.svg')} alt="" width={48} height={48} />
               </div>
               <p>
                 Run by <strong>Taimur Hassan</strong>, founder of Mehran Education
@@ -285,7 +287,7 @@ export default function App() {
           <div className="shell">
             <img
               className="join-mark reveal"
-              src="/brand/te-mark-on-dark.svg"
+              src={asset('brand/te-mark-on-dark.svg')}
               alt=""
               width={180}
               height={180}
