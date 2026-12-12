@@ -2,7 +2,8 @@
 
 Premium landing page for the Skool community.
 
-**Live:** https://taimurhh.github.io/the-teacher-economy/
+**Live (Vercel):** deploy URL after `vercel --prod`  
+**GitHub Pages:** https://taimurhh.github.io/the-teacher-economy/
 
 ## Run locally
 
@@ -27,4 +28,4 @@ Deployed automatically to GitHub Pages on every push to `main`.
 - Brand: charcoal `#18181C`, violet `#723BFA`, lime `#B9F500`, Space Grotesk
 - Join CTA → https://www.skool.com/the-teacher-economy-1351
 - Copy is global (no country or language callouts)
-- Vite `base` is `/the-teacher-economy/` for project Pages
+- Vite `base` defaults to `/` (Vercel). GitHub Pages builds with `BASE_PATH=/the-teacher-economy/`

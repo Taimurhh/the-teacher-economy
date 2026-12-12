@@ -31,6 +31,8 @@ jobs:
         run: npm ci
 
       - name: Build
+        env:
+          BASE_PATH: /the-teacher-economy/
         run: npm run build
 
       - name: Upload Pages artifact
